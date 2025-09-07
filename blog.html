@@ -1,0 +1,703 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog - Nova Trails</title>
+    <meta name="description" content="Discover travel stories, wildlife insights, and adventure tips from Nova Trails' expert guides and travelers">
+    <meta name="author" content="Nova Trails">
+    <link rel="icon" type="image/png" href="images/logo.jpg">
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Common Styles -->
+    <link rel="stylesheet" href="common.css">
+</head>
+<body>
+    <!-- Include Header -->
+    <div id="header-placeholder"></div>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <!-- Page Hero Section -->
+        <section class="page-hero" style="background-image: url('https://images.unsplash.com/photo-1547036967-23d11aacaee0?w=1920&h=1080&fit=crop&crop=center&q=90');">
+            <div class="page-hero-overlay"></div>
+            <div class="page-hero-content">
+                <h1 class="page-hero-title">Travel Stories & Insights</h1>
+                <p class="page-hero-subtitle">Discover the magic of Tanzania through expert guides, traveler stories, and wildlife insights</p>
+            </div>
+        </section>
+
+        <!-- Breadcrumb -->
+        <div class="breadcrumb">
+            <div class="breadcrumb-container">
+                <nav class="breadcrumb-nav">
+                    <a href="index.html" class="breadcrumb-link">Home</a>
+                    <span class="breadcrumb-separator">/</span>
+                    <span>Blog</span>
+                </nav>
+            </div>
+        </div>
+
+        <!-- Featured Article -->
+        <section class="section">
+            <div class="container">
+                <div class="featured-article">
+                    <div class="grid-2">
+                        <div class="featured-content">
+                            <div class="article-meta">
+                                <span class="article-category">Featured Story</span>
+                                <span class="article-date">March 15, 2024</span>
+                            </div>
+                            <h2 class="featured-title">The Great Migration: Nature's Most Spectacular Show</h2>
+                            <p class="featured-excerpt">Experience the awe-inspiring journey of over two million wildebeest, zebras, and gazelles as they traverse the Serengeti ecosystem in search of fresh grazing lands. This natural phenomenon is truly one of the world's greatest wildlife spectacles.</p>
+                            <div class="article-author">
+                                <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=50&h=50&fit=crop&crop=face&q=90" alt="John Mwangi" class="author-avatar">
+                                <div class="author-info">
+                                    <span class="author-name">John Mwangi</span>
+                                    <span class="author-role">Lead Safari Guide</span>
+                                </div>
+                            </div>
+                            <a href="#" class="btn btn-primary">Read Full Story</a>
+                        </div>
+                        <div class="featured-image">
+                            <img src="https://images.unsplash.com/photo-1549366021-9f761d040a94?w=800&h=500&fit=crop&crop=center&q=90" alt="Great Migration" class="featured-img">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Blog Categories -->
+        <section class="section bg-light">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Explore by Category</h2>
+                    <p class="section-subtitle">Find stories that match your interests</p>
+                </div>
+                
+                <div class="category-filters">
+                    <button class="category-btn active" data-category="all">All Stories</button>
+                    <button class="category-btn" data-category="wildlife">Wildlife</button>
+                    <button class="category-btn" data-category="culture">Culture</button>
+                    <button class="category-btn" data-category="adventure">Adventure</button>
+                    <button class="category-btn" data-category="photography">Photography</button>
+                    <button class="category-btn" data-category="tips">Travel Tips</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Blog Articles -->
+        <section class="section">
+            <div class="container">
+                <div class="blog-grid" id="blog-grid">
+                    <!-- Wildlife Articles -->
+                    <article class="blog-card" data-category="wildlife">
+                        <div class="card-image">
+                            <img src="https://images.unsplash.com/photo-1564760055775-d63b17a55c44?w=400&h=250&fit=crop&crop=center&q=90" alt="Big Five Safari" class="card-img">
+                            <div class="article-category-tag">Wildlife</div>
+                        </div>
+                        <div class="card-content">
+                            <div class="article-meta">
+                                <span class="article-date">March 10, 2024</span>
+                                <span class="read-time">5 min read</span>
+                            </div>
+                            <h3 class="card-title">Complete Guide to Tanzania's Big Five</h3>
+                            <p class="card-description">Learn about Africa's most iconic animals and the best places to spot them during your Tanzania safari adventure.</p>
+                            <div class="article-author">
+                                <img src="https://images.unsplash.com/photo-1494790108755-2616b612b547?w=40&h=40&fit=crop&crop=face&q=90" alt="Sarah Kimani" class="author-avatar">
+                                <span class="author-name">Sarah Kimani</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Culture Articles -->
+                    <article class="blog-card" data-category="culture">
+                        <div class="card-image">
+                            <img src="https://images.unsplash.com/photo-1578662996442-48f60103fc96?w=400&h=250&fit=crop&crop=center&q=90" alt="Maasai Culture" class="card-img">
+                            <div class="article-category-tag">Culture</div>
+                        </div>
+                        <div class="card-content">
+                            <div class="article-meta">
+                                <span class="article-date">March 8, 2024</span>
+                                <span class="read-time">7 min read</span>
+                            </div>
+                            <h3 class="card-title">Living with the Maasai: A Cultural Journey</h3>
+                            <p class="card-description">Discover the rich traditions, customs, and daily life of the Maasai people during an authentic cultural exchange.</p>
+                            <div class="article-author">
+                                <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=40&h=40&fit=crop&crop=face&q=90" alt="David Mollel" class="author-avatar">
+                                <span class="author-name">David Mollel</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Adventure Articles -->
+                    <article class="blog-card" data-category="adventure">
+                        <div class="card-image">
+                            <img src="https://images.unsplash.com/photo-1577717903315-1691ae25ab3f?w=400&h=250&fit=crop&crop=center&q=90" alt="Kilimanjaro Climbing" class="card-img">
+                            <div class="article-category-tag">Adventure</div>
+                        </div>
+                        <div class="card-content">
+                            <div class="article-meta">
+                                <span class="article-date">March 5, 2024</span>
+                                <span class="read-time">10 min read</span>
+                            </div>
+                            <h3 class="card-title">Conquering Kilimanjaro: A Beginner's Guide</h3>
+                            <p class="card-description">Everything you need to know about climbing Africa's highest peak, from preparation to summit day.</p>
+                            <div class="article-author">
+                                <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=40&h=40&fit=crop&crop=face&q=90" alt="John Mwangi" class="author-avatar">
+                                <span class="author-name">John Mwangi</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Photography Articles -->
+                    <article class="blog-card" data-category="photography">
+                        <div class="card-image">
+                            <img src="https://images.unsplash.com/photo-1516426122078-c23e76319801?w=400&h=250&fit=crop&crop=center&q=90" alt="Wildlife Photography" class="card-img">
+                            <div class="article-category-tag">Photography</div>
+                        </div>
+                        <div class="card-content">
+                            <div class="article-meta">
+                                <span class="article-date">March 3, 2024</span>
+                                <span class="read-time">8 min read</span>
+                            </div>
+                            <h3 class="card-title">Wildlife Photography Tips for Safari</h3>
+                            <p class="card-description">Master the art of capturing stunning wildlife photos with expert tips from professional safari photographers.</p>
+                            <div class="article-author">
+                                <img src="https://images.unsplash.com/photo-1494790108755-2616b612b547?w=40&h=40&fit=crop&crop=face&q=90" alt="Sarah Kimani" class="author-avatar">
+                                <span class="author-name">Sarah Kimani</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Travel Tips Articles -->
+                    <article class="blog-card" data-category="tips">
+                        <div class="card-image">
+                            <img src="https://images.unsplash.com/photo-1484821582734-6c6c9f99a672?w=400&h=250&fit=crop&crop=center&q=90" alt="Packing for Safari" class="card-img">
+                            <div class="article-category-tag">Travel Tips</div>
+                        </div>
+                        <div class="card-content">
+                            <div class="article-meta">
+                                <span class="article-date">March 1, 2024</span>
+                                <span class="read-time">6 min read</span>
+                            </div>
+                            <h3 class="card-title">Essential Packing List for Tanzania Safari</h3>
+                            <p class="card-description">Pack smart for your safari adventure with our comprehensive guide to essential and optional items.</p>
+                            <div class="article-author">
+                                <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=40&h=40&fit=crop&crop=face&q=90" alt="David Mollel" class="author-avatar">
+                                <span class="author-name">David Mollel</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- More Wildlife Articles -->
+                    <article class="blog-card" data-category="wildlife">
+                        <div class="card-image">
+                            <img src="https://images.unsplash.com/photo-1551969014-7d2c4cddf0b6?w=400&h=250&fit=crop&crop=center&q=90" alt="Bird Watching" class="card-img">
+                            <div class="article-category-tag">Wildlife</div>
+                        </div>
+                        <div class="card-content">
+                            <div class="article-meta">
+                                <span class="article-date">February 28, 2024</span>
+                                <span class="read-time">4 min read</span>
+                            </div>
+                            <h3 class="card-title">Tanzania's Amazing Bird Species</h3>
+                            <p class="card-description">Discover over 1,000 bird species that call Tanzania home, from colorful bee-eaters to magnificent eagles.</p>
+                            <div class="article-author">
+                                <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=40&h=40&fit=crop&crop=face&q=90" alt="John Mwangi" class="author-avatar">
+                                <span class="author-name">John Mwangi</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- More Adventure Articles -->
+                    <article class="blog-card" data-category="adventure">
+                        <div class="card-image">
+                            <img src="https://images.unsplash.com/photo-1582719201952-a53cf7d1e72c?w=400&h=250&fit=crop&crop=center&q=90" alt="Hiking Adventures" class="card-img">
+                            <div class="article-category-tag">Adventure</div>
+                        </div>
+                        <div class="card-content">
+                            <div class="article-meta">
+                                <span class="article-date">February 25, 2024</span>
+                                <span class="read-time">9 min read</span>
+                            </div>
+                            <h3 class="card-title">Hidden Hiking Trails in Northern Tanzania</h3>
+                            <p class="card-description">Explore lesser-known hiking destinations that offer stunning views and unique wildlife encounters.</p>
+                            <div class="article-author">
+                                <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=40&h=40&fit=crop&crop=face&q=90" alt="David Mollel" class="author-avatar">
+                                <span class="author-name">David Mollel</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- More Culture Articles -->
+                    <article class="blog-card" data-category="culture">
+                        <div class="card-image">
+                            <img src="https://images.unsplash.com/photo-1571897149738-2daa3bfe2c83?w=400&h=250&fit=crop&crop=center&q=90" alt="Local Markets" class="card-img">
+                            <div class="article-category-tag">Culture</div>
+                        </div>
+                        <div class="card-content">
+                            <div class="article-meta">
+                                <span class="article-date">February 22, 2024</span>
+                                <span class="read-time">5 min read</span>
+                            </div>
+                            <h3 class="card-title">Exploring Tanzania's Vibrant Local Markets</h3>
+                            <p class="card-description">Immerse yourself in local culture by visiting bustling markets filled with crafts, spices, and fresh produce.</p>
+                            <div class="article-author">
+                                <img src="https://images.unsplash.com/photo-1494790108755-2616b612b547?w=40&h=40&fit=crop&crop=face&q=90" alt="Sarah Kimani" class="author-avatar">
+                                <span class="author-name">Sarah Kimani</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- More Tips Articles -->
+                    <article class="blog-card" data-category="tips">
+                        <div class="card-image">
+                            <img src="https://images.unsplash.com/photo-1578313247791-4ba24c2d6d39?w=400&h=250&fit=crop&crop=center&q=90" alt="Health and Safety" class="card-img">
+                            <div class="article-category-tag">Travel Tips</div>
+                        </div>
+                        <div class="card-content">
+                            <div class="article-meta">
+                                <span class="article-date">February 20, 2024</span>
+                                <span class="read-time">7 min read</span>
+                            </div>
+                            <h3 class="card-title">Health and Safety Tips for Tanzania Travel</h3>
+                            <p class="card-description">Stay healthy and safe during your Tanzania adventure with essential tips on vaccinations, precautions, and emergency contacts.</p>
+                            <div class="article-author">
+                                <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=40&h=40&fit=crop&crop=face&q=90" alt="John Mwangi" class="author-avatar">
+                                <span class="author-name">John Mwangi</span>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+
+                <!-- Load More Button -->
+                <div class="text-center mt-5">
+                    <button class="btn btn-secondary" id="load-more">Load More Articles</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Newsletter Section -->
+        <section class="section newsletter-section bg-primary">
+            <div class="container">
+                <div class="newsletter-content text-center">
+                    <h2 class="newsletter-title">Stay Updated with Our Latest Stories</h2>
+                    <p class="newsletter-subtitle">Get the latest travel insights, wildlife updates, and adventure tips delivered to your inbox</p>
+                    <form class="newsletter-form-inline">
+                        <div class="form-group-inline">
+                            <input type="email" class="newsletter-input-inline" placeholder="Enter your email address" required>
+                            <button type="submit" class="btn btn-white">Subscribe</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Include Footer -->
+    <div id="footer-placeholder"></div>
+
+    <style>
+        /* Featured Article */
+        .featured-article {
+            background: white;
+            border-radius: 20px;
+            padding: 40px;
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.1);
+            margin-bottom: 40px;
+        }
+
+        .featured-content {
+            padding-right: 20px;
+        }
+
+        .featured-title {
+            font-family: 'Playfair Display', serif;
+            font-size: 2.5rem;
+            font-weight: 600;
+            color: #1e293b;
+            margin-bottom: 16px;
+            line-height: 1.3;
+        }
+
+        .featured-excerpt {
+            font-size: 18px;
+            color: #64748b;
+            line-height: 1.7;
+            margin-bottom: 24px;
+        }
+
+        .featured-img {
+            width: 100%;
+            height: 400px;
+            object-fit: cover;
+            border-radius: 16px;
+        }
+
+        /* Article Meta */
+        .article-meta {
+            display: flex;
+            gap: 16px;
+            margin-bottom: 16px;
+            font-size: 14px;
+        }
+
+        .article-category {
+            color: #8bc34a;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        .article-date {
+            color: #94a3b8;
+        }
+
+        .read-time {
+            color: #94a3b8;
+        }
+
+        /* Author Info */
+        .article-author {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            margin-bottom: 24px;
+        }
+
+        .author-avatar {
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            object-fit: cover;
+        }
+
+        .author-info {
+            display: flex;
+            flex-direction: column;
+        }
+
+        .author-name {
+            font-weight: 600;
+            color: #1e293b;
+            font-size: 14px;
+        }
+
+        .author-role {
+            color: #64748b;
+            font-size: 12px;
+        }
+
+        /* Category Filters */
+        .category-filters {
+            display: flex;
+            justify-content: center;
+            gap: 16px;
+            flex-wrap: wrap;
+        }
+
+        .category-btn {
+            padding: 12px 24px;
+            border: 2px solid #e2e8f0;
+            background: white;
+            color: #64748b;
+            border-radius: 50px;
+            font-weight: 500;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            font-size: 14px;
+        }
+
+        .category-btn:hover,
+        .category-btn.active {
+            background: #8bc34a;
+            border-color: #8bc34a;
+            color: white;
+        }
+
+        /* Blog Grid */
+        .blog-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 30px;
+        }
+
+        .blog-card {
+            background: white;
+            border-radius: 16px;
+            overflow: hidden;
+            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+            transition: all 0.3s ease;
+            cursor: pointer;
+        }
+
+        .blog-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+        }
+
+        .card-image {
+            position: relative;
+            overflow: hidden;
+        }
+
+        .card-img {
+            width: 100%;
+            height: 220px;
+            object-fit: cover;
+            transition: transform 0.3s ease;
+        }
+
+        .blog-card:hover .card-img {
+            transform: scale(1.05);
+        }
+
+        .article-category-tag {
+            position: absolute;
+            top: 16px;
+            left: 16px;
+            background: rgba(139, 195, 74, 0.9);
+            color: white;
+            padding: 6px 12px;
+            border-radius: 20px;
+            font-size: 12px;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        /* Newsletter Section */
+        .newsletter-section {
+            color: white;
+        }
+
+        .newsletter-title {
+            font-family: 'Playfair Display', serif;
+            font-size: 2.5rem;
+            font-weight: 600;
+            margin-bottom: 16px;
+        }
+
+        .newsletter-subtitle {
+            font-size: 18px;
+            margin-bottom: 32px;
+            opacity: 0.9;
+        }
+
+        .newsletter-form-inline {
+            max-width: 500px;
+            margin: 0 auto;
+        }
+
+        .form-group-inline {
+            display: flex;
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 50px;
+            padding: 6px;
+            backdrop-filter: blur(10px);
+        }
+
+        .newsletter-input-inline {
+            flex: 1;
+            border: none;
+            background: transparent;
+            padding: 12px 20px;
+            color: white;
+            font-size: 16px;
+            outline: none;
+        }
+
+        .newsletter-input-inline::placeholder {
+            color: rgba(255, 255, 255, 0.7);
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .featured-article {
+                padding: 30px 20px;
+            }
+
+            .featured-content {
+                padding-right: 0;
+                margin-bottom: 30px;
+            }
+
+            .featured-title {
+                font-size: 2rem;
+            }
+
+            .featured-img {
+                height: 250px;
+            }
+
+            .blog-grid {
+                grid-template-columns: 1fr;
+                gap: 20px;
+            }
+
+            .category-filters {
+                gap: 8px;
+            }
+
+            .category-btn {
+                padding: 8px 16px;
+                font-size: 13px;
+            }
+
+            .newsletter-title {
+                font-size: 2rem;
+            }
+
+            .form-group-inline {
+                flex-direction: column;
+                gap: 8px;
+                background: transparent;
+                padding: 0;
+            }
+
+            .newsletter-input-inline {
+                background: rgba(255, 255, 255, 0.1);
+                border-radius: 50px;
+                border: 1px solid rgba(255, 255, 255, 0.2);
+            }
+        }
+
+        @media (max-width: 480px) {
+            .featured-article {
+                padding: 20px 16px;
+            }
+
+            .featured-title {
+                font-size: 1.5rem;
+            }
+
+            .card-content {
+                padding: 20px 16px;
+            }
+
+            .blog-grid {
+                grid-template-columns: 1fr;
+                gap: 16px;
+            }
+        }
+
+        /* Animation for filtering */
+        .blog-card.hidden {
+            display: none;
+        }
+
+        .blog-card.show {
+            display: block;
+            animation: fadeIn 0.5s ease-in-out;
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+    </style>
+
+    <script>
+        // Load header and footer
+        document.addEventListener('DOMContentLoaded', function() {
+            // Load header
+            fetch('header.html')
+                .then(response => response.text())
+                .then(data => {
+                    document.getElementById('header-placeholder').innerHTML = data;
+                    const headerScript = document.querySelector('#header-placeholder script');
+                    if (headerScript) {
+                        eval(headerScript.innerHTML);
+                    }
+                })
+                .catch(error => console.error('Error loading header:', error));
+
+            // Load footer
+            fetch('footer.html')
+                .then(response => response.text())
+                .then(data => {
+                    document.getElementById('footer-placeholder').innerHTML = data;
+                    const footerScript = document.querySelector('#footer-placeholder script');
+                    if (footerScript) {
+                        eval(footerScript.innerHTML);
+                    }
+                })
+                .catch(error => console.error('Error loading footer:', error));
+
+            // Category filtering
+            const categoryBtns = document.querySelectorAll('.category-btn');
+            const blogCards = document.querySelectorAll('.blog-card');
+
+            categoryBtns.forEach(btn => {
+                btn.addEventListener('click', () => {
+                    // Remove active class from all buttons
+                    categoryBtns.forEach(b => b.classList.remove('active'));
+                    // Add active class to clicked button
+                    btn.classList.add('active');
+
+                    const category = btn.getAttribute('data-category');
+
+                    // Filter blog cards
+                    blogCards.forEach(card => {
+                        if (category === 'all' || card.getAttribute('data-category') === category) {
+                            card.style.display = 'block';
+                            card.classList.add('show');
+                        } else {
+                            card.style.display = 'none';
+                            card.classList.remove('show');
+                        }
+                    });
+                });
+            });
+
+            // Load more functionality
+            const loadMoreBtn = document.getElementById('load-more');
+            let articlesShown = 9; // Initially show 9 articles
+
+            loadMoreBtn.addEventListener('click', () => {
+                // In a real application, you would load more articles from your backend
+                console.log('Loading more articles...');
+                
+                // For demo purposes, show a message
+                loadMoreBtn.textContent = 'Loading...';
+                
+                setTimeout(() => {
+                    loadMoreBtn.textContent = 'No more articles';
+                    loadMoreBtn.disabled = true;
+                    loadMoreBtn.style.opacity = '0.5';
+                }, 1000);
+            });
+
+            // Newsletter form
+            const newsletterForm = document.querySelector('.newsletter-form-inline');
+            newsletterForm.addEventListener('submit', function(e) {
+                e.preventDefault();
+                const email = this.querySelector('.newsletter-input-inline').value;
+                console.log('Newsletter subscription:', email);
+                alert('Thank you for subscribing to our newsletter!');
+                this.reset();
+            });
+
+            // Blog card click events
+            blogCards.forEach(card => {
+                card.addEventListener('click', () => {
+                    // In a real application, you would navigate to the full article
+                    const title = card.querySelector('.card-title').textContent;
+                    console.log('Opening article:', title);
+                    // For demo purposes, show an alert
+                    alert(`Opening article: ${title}\n\nIn a real application, this would navigate to the full article page.`);
+                });
+            });
+        });
+    </script>
+</body>
+</html>

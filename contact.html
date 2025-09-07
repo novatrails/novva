@@ -1,0 +1,662 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - Nova Trails</title>
+    <meta name="description" content="Get in touch with Nova Trails - Expert travel consultants ready to plan your perfect Tanzania adventure">
+    <meta name="author" content="Nova Trails">
+    <link rel="icon" type="image/png" href="images/logo.jpg">
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Common Styles -->
+    <link rel="stylesheet" href="common.css">
+    
+    <!-- Leaflet CSS for Map -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.css" />
+</head>
+<body>
+    <!-- Include Header -->
+    <div id="header-placeholder"></div>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <!-- Page Hero Section -->
+        <section class="page-hero" style="background-image: url('https://images.unsplash.com/photo-1559827260-dc66d52bef19?w=1920&h=1080&fit=crop&crop=center&q=90');">
+            <div class="page-hero-overlay"></div>
+            <div class="page-hero-content">
+                <h1 class="page-hero-title">Contact Us</h1>
+                <p class="page-hero-subtitle">Ready to start your next adventure? Let's plan something extraordinary together</p>
+            </div>
+        </section>
+
+        <!-- Breadcrumb -->
+        <div class="breadcrumb">
+            <div class="breadcrumb-container">
+                <nav class="breadcrumb-nav">
+                    <a href="index.html" class="breadcrumb-link">Home</a>
+                    <span class="breadcrumb-separator">/</span>
+                    <span>Contact</span>
+                </nav>
+            </div>
+        </div>
+
+        <!-- Contact Section -->
+        <section class="section">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Get in Touch</h2>
+                    <p class="section-subtitle">Our expert travel consultants are ready to help you plan your perfect Tanzania adventure</p>
+                </div>
+                
+                <div class="grid-2 contact-grid">
+                    <!-- Contact Form -->
+                    <div class="contact-form-container">
+                        <div class="form-card">
+                            <h3 class="form-title">Send us a Message</h3>
+                            <p class="form-subtitle">Tell us about your dream adventure and we'll create a personalized itinerary just for you.</p>
+                            
+                            <form class="contact-form" id="contact-form">
+                                <div class="form-row">
+                                    <div class="form-group">
+                                        <label for="first-name" class="form-label">First Name *</label>
+                                        <input type="text" id="first-name" name="firstName" class="form-input" required>
+                                    </div>
+                                    <div class="form-group">
+                                        <label for="last-name" class="form-label">Last Name *</label>
+                                        <input type="text" id="last-name" name="lastName" class="form-input" required>
+                                    </div>
+                                </div>
+                                
+                                <div class="form-row">
+                                    <div class="form-group">
+                                        <label for="email" class="form-label">Email Address *</label>
+                                        <input type="email" id="email" name="email" class="form-input" required>
+                                    </div>
+                                    <div class="form-group">
+                                        <label for="phone" class="form-label">Phone Number</label>
+                                        <input type="tel" id="phone" name="phone" class="form-input">
+                                    </div>
+                                </div>
+                                
+                                <div class="form-group">
+                                    <label for="country" class="form-label">Country *</label>
+                                    <select id="country" name="country" class="form-select" required>
+                                        <option value="">Select your country</option>
+                                        <option value="US">United States</option>
+                                        <option value="UK">United Kingdom</option>
+                                        <option value="CA">Canada</option>
+                                        <option value="AU">Australia</option>
+                                        <option value="DE">Germany</option>
+                                        <option value="FR">France</option>
+                                        <option value="ES">Spain</option>
+                                        <option value="IT">Italy</option>
+                                        <option value="NL">Netherlands</option>
+                                        <option value="other">Other</option>
+                                    </select>
+                                </div>
+                                
+                                <div class="form-group">
+                                    <label for="travel-type" class="form-label">Type of Adventure *</label>
+                                    <select id="travel-type" name="travelType" class="form-select" required>
+                                        <option value="">Select adventure type</option>
+                                        <option value="safari">Safari Experience</option>
+                                        <option value="kilimanjaro">Mount Kilimanjaro Climb</option>
+                                        <option value="cultural">Cultural Tours</option>
+                                        <option value="photography">Photography Safari</option>
+                                        <option value="family">Family Adventure</option>
+                                        <option value="luxury">Luxury Safari</option>
+                                        <option value="custom">Custom Adventure</option>
+                                    </select>
+                                </div>
+                                
+                                <div class="form-row">
+                                    <div class="form-group">
+                                        <label for="travel-date" class="form-label">Preferred Travel Date</label>
+                                        <input type="date" id="travel-date" name="travelDate" class="form-input">
+                                    </div>
+                                    <div class="form-group">
+                                        <label for="group-size" class="form-label">Group Size</label>
+                                        <select id="group-size" name="groupSize" class="form-select">
+                                            <option value="">Select group size</option>
+                                            <option value="1">Solo Traveler</option>
+                                            <option value="2">Couple (2 people)</option>
+                                            <option value="3-4">Small Group (3-4 people)</option>
+                                            <option value="5-8">Medium Group (5-8 people)</option>
+                                            <option value="9+">Large Group (9+ people)</option>
+                                        </select>
+                                    </div>
+                                </div>
+                                
+                                <div class="form-group">
+                                    <label for="budget" class="form-label">Budget Range (USD)</label>
+                                    <select id="budget" name="budget" class="form-select">
+                                        <option value="">Select budget range</option>
+                                        <option value="1000-2500">$1,000 - $2,500 per person</option>
+                                        <option value="2500-5000">$2,500 - $5,000 per person</option>
+                                        <option value="5000-10000">$5,000 - $10,000 per person</option>
+                                        <option value="10000+">$10,000+ per person</option>
+                                    </select>
+                                </div>
+                                
+                                <div class="form-group">
+                                    <label for="message" class="form-label">Tell us about your dream adventure *</label>
+                                    <textarea id="message" name="message" class="form-textarea" placeholder="Describe your ideal Tanzania experience, any special interests, dietary requirements, or questions you have..." required></textarea>
+                                </div>
+                                
+                                <div class="form-group">
+                                    <label class="checkbox-label">
+                                        <input type="checkbox" name="newsletter" class="form-checkbox">
+                                        <span class="checkmark"></span>
+                                        Subscribe to our newsletter for travel tips and exclusive offers
+                                    </label>
+                                </div>
+                                
+                                <button type="submit" class="btn btn-primary form-submit">Send Message</button>
+                            </form>
+                        </div>
+                    </div>
+                    
+                    <!-- Contact Information -->
+                    <div class="contact-info-container">
+                        <div class="contact-info-card">
+                            <h3 class="info-title">Contact Information</h3>
+                            <p class="info-subtitle">Reach out to us directly using any of the methods below</p>
+                            
+                            <div class="contact-methods">
+                                <div class="contact-method">
+                                    <div class="method-icon">📍</div>
+                                    <div class="method-content">
+                                        <h4 class="method-title">Visit Our Office</h4>
+                                        <p class="method-text">Arusha, Tanzania<br>East Africa</p>
+                                    </div>
+                                </div>
+                                
+                                <div class="contact-method">
+                                    <div class="method-icon">📞</div>
+                                    <div class="method-content">
+                                        <h4 class="method-title">Call Us</h4>
+                                        <p class="method-text">+255 123 456 789<br>Available 24/7</p>
+                                    </div>
+                                </div>
+                                
+                                <div class="contact-method">
+                                    <div class="method-icon">✉️</div>
+                                    <div class="method-content">
+                                        <h4 class="method-title">Email Us</h4>
+                                        <p class="method-text">info@novatrails.com<br>hello@novatrails.com</p>
+                                    </div>
+                                </div>
+                                
+                                <div class="contact-method">
+                                    <div class="method-icon">💬</div>
+                                    <div class="method-content">
+                                        <h4 class="method-title">WhatsApp</h4>
+                                        <p class="method-text">+255 123 456 789<br>Quick responses</p>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="office-hours">
+                                <h4 class="hours-title">Office Hours</h4>
+                                <div class="hours-list">
+                                    <div class="hours-item">
+                                        <span class="day">Monday - Friday</span>
+                                        <span class="time">8:00 AM - 6:00 PM</span>
+                                    </div>
+                                    <div class="hours-item">
+                                        <span class="day">Saturday</span>
+                                        <span class="time">9:00 AM - 4:00 PM</span>
+                                    </div>
+                                    <div class="hours-item">
+                                        <span class="day">Sunday</span>
+                                        <span class="time">10:00 AM - 2:00 PM</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Map Section -->
+        <section class="section map-section bg-light">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Find Us</h2>
+                    <p class="section-subtitle">Located in the heart of Arusha, gateway to Tanzania's most incredible destinations</p>
+                </div>
+                
+                <div class="map-container">
+                    <div id="map"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- FAQ Section -->
+        <section class="section">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Frequently Asked Questions</h2>
+                    <p class="section-subtitle">Quick answers to common questions about planning your Tanzania adventure</p>
+                </div>
+                
+                <div class="faq-container">
+                    <div class="faq-item">
+                        <div class="faq-question">
+                            <h4>How far in advance should I book my safari?</h4>
+                            <span class="faq-toggle">+</span>
+                        </div>
+                        <div class="faq-answer">
+                            <p>We recommend booking 3-6 months in advance, especially for peak seasons (June-October and December-January). However, we can often accommodate last-minute bookings depending on availability.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="faq-item">
+                        <div class="faq-question">
+                            <h4>What's included in your safari packages?</h4>
+                            <span class="faq-toggle">+</span>
+                        </div>
+                        <div class="faq-answer">
+                            <p>Our packages typically include accommodation, all meals, transportation, park fees, professional guide services, and game drives. Specific inclusions vary by package - we'll provide detailed information when we create your custom itinerary.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="faq-item">
+                        <div class="faq-question">
+                            <h4>Do I need a visa to visit Tanzania?</h4>
+                            <span class="faq-toggle">+</span>
+                        </div>
+                        <div class="faq-answer">
+                            <p>Most visitors need a visa, which can be obtained online in advance or upon arrival. We'll provide specific visa requirements based on your nationality and help guide you through the process.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="faq-item">
+                        <div class="faq-question">
+                            <h4>What should I pack for my safari?</h4>
+                            <span class="faq-toggle">+</span>
+                        </div>
+                        <div class="faq-answer">
+                            <p>We provide a comprehensive packing list after booking, but essentials include neutral-colored clothing, comfortable walking shoes, sun protection, and a good camera. We'll tailor recommendations based on your specific itinerary and travel dates.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="faq-item">
+                        <div class="faq-question">
+                            <h4>Is Tanzania safe for tourists?</h4>
+                            <span class="faq-toggle">+</span>
+                        </div>
+                        <div class="faq-answer">
+                            <p>Tanzania is generally very safe for tourists, especially in safari areas and with reputable tour operators. We prioritize safety in all our operations and provide 24/7 support during your journey.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Include Footer -->
+    <div id="footer-placeholder"></div>
+
+    <style>
+        /* Contact Grid */
+        .contact-grid {
+            gap: 60px;
+            align-items: flex-start;
+        }
+
+        /* Form Styles */
+        .form-card {
+            background: white;
+            border-radius: 20px;
+            padding: 40px;
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.1);
+        }
+
+        .form-title {
+            font-family: 'Playfair Display', serif;
+            font-size: 2rem;
+            font-weight: 600;
+            color: #1e293b;
+            margin-bottom: 12px;
+        }
+
+        .form-subtitle {
+            color: #64748b;
+            margin-bottom: 32px;
+            line-height: 1.6;
+        }
+
+        .form-row {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+        }
+
+        .form-submit {
+            width: 100%;
+            margin-top: 10px;
+        }
+
+        /* Contact Info Card */
+        .contact-info-card {
+            background: white;
+            border-radius: 20px;
+            padding: 40px;
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.1);
+            height: fit-content;
+        }
+
+        .info-title {
+            font-family: 'Playfair Display', serif;
+            font-size: 2rem;
+            font-weight: 600;
+            color: #1e293b;
+            margin-bottom: 12px;
+        }
+
+        .info-subtitle {
+            color: #64748b;
+            margin-bottom: 32px;
+            line-height: 1.6;
+        }
+
+        .contact-methods {
+            margin-bottom: 32px;
+        }
+
+        .contact-method {
+            display: flex;
+            gap: 16px;
+            margin-bottom: 24px;
+        }
+
+        .method-icon {
+            width: 50px;
+            height: 50px;
+            background: linear-gradient(135deg, #8bc34a 0%, #5a8f3d 100%);
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 20px;
+            flex-shrink: 0;
+        }
+
+        .method-title {
+            font-weight: 600;
+            color: #1e293b;
+            margin-bottom: 4px;
+        }
+
+        .method-text {
+            color: #64748b;
+            line-height: 1.5;
+        }
+
+        /* Office Hours */
+        .office-hours {
+            border-top: 1px solid #e2e8f0;
+            padding-top: 24px;
+        }
+
+        .hours-title {
+            font-weight: 600;
+            color: #1e293b;
+            margin-bottom: 16px;
+        }
+
+        .hours-item {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 8px;
+        }
+
+        .day {
+            color: #475569;
+        }
+
+        .time {
+            color: #8bc34a;
+            font-weight: 500;
+        }
+
+        /* Checkbox Styles */
+        .checkbox-label {
+            display: flex;
+            align-items: flex-start;
+            gap: 12px;
+            cursor: pointer;
+            font-size: 14px;
+            color: #475569;
+            line-height: 1.5;
+        }
+
+        .form-checkbox {
+            appearance: none;
+            width: 18px;
+            height: 18px;
+            border: 2px solid #d1d5db;
+            border-radius: 4px;
+            background: white;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            margin: 0;
+        }
+
+        .form-checkbox:checked {
+            background: #8bc34a;
+            border-color: #8bc34a;
+        }
+
+        .form-checkbox:checked::after {
+            content: '✓';
+            color: white;
+            font-size: 12px;
+            font-weight: bold;
+            display: block;
+            text-align: center;
+            line-height: 14px;
+        }
+
+        /* Map Section */
+        .map-container {
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.1);
+        }
+
+        #map {
+            width: 100%;
+            height: 400px;
+        }
+
+        /* FAQ Section */
+        .faq-container {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .faq-item {
+            border: 1px solid #e2e8f0;
+            border-radius: 12px;
+            margin-bottom: 16px;
+            overflow: hidden;
+        }
+
+        .faq-question {
+            padding: 20px 24px;
+            background: white;
+            cursor: pointer;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            transition: all 0.3s ease;
+        }
+
+        .faq-question:hover {
+            background: #f8fafc;
+        }
+
+        .faq-question h4 {
+            font-weight: 600;
+            color: #1e293b;
+            margin: 0;
+        }
+
+        .faq-toggle {
+            font-size: 24px;
+            color: #8bc34a;
+            font-weight: bold;
+            transition: transform 0.3s ease;
+        }
+
+        .faq-item.active .faq-toggle {
+            transform: rotate(45deg);
+        }
+
+        .faq-answer {
+            padding: 0 24px;
+            background: #f8fafc;
+            max-height: 0;
+            overflow: hidden;
+            transition: all 0.3s ease;
+        }
+
+        .faq-item.active .faq-answer {
+            padding: 20px 24px;
+            max-height: 200px;
+        }
+
+        .faq-answer p {
+            color: #64748b;
+            line-height: 1.6;
+            margin: 0;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .contact-grid {
+                gap: 40px;
+            }
+
+            .form-card,
+            .contact-info-card {
+                padding: 30px 20px;
+            }
+
+            .form-row {
+                grid-template-columns: 1fr;
+                gap: 0;
+            }
+
+            .form-title,
+            .info-title {
+                font-size: 1.5rem;
+            }
+
+            .contact-method {
+                flex-direction: column;
+                text-align: center;
+                gap: 12px;
+            }
+
+            .method-icon {
+                margin: 0 auto;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .form-card,
+            .contact-info-card {
+                padding: 20px 16px;
+            }
+
+            .faq-question {
+                padding: 16px 20px;
+            }
+
+            .faq-answer {
+                padding: 0 20px;
+            }
+
+            .faq-item.active .faq-answer {
+                padding: 16px 20px;
+            }
+        }
+    </style>
+
+    <!-- Leaflet JS -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.js"></script>
+
+    <script>
+        // Load header and footer
+        document.addEventListener('DOMContentLoaded', function() {
+            // Load header
+            fetch('header.html')
+                .then(response => response.text())
+                .then(data => {
+                    document.getElementById('header-placeholder').innerHTML = data;
+                    const headerScript = document.querySelector('#header-placeholder script');
+                    if (headerScript) {
+                        eval(headerScript.innerHTML);
+                    }
+                })
+                .catch(error => console.error('Error loading header:', error));
+
+            // Load footer
+            fetch('footer.html')
+                .then(response => response.text())
+                .then(data => {
+                    document.getElementById('footer-placeholder').innerHTML = data;
+                    const footerScript = document.querySelector('#footer-placeholder script');
+                    if (footerScript) {
+                        eval(footerScript.innerHTML);
+                    }
+                })
+                .catch(error => console.error('Error loading footer:', error));
+
+            // Initialize map
+            const map = L.map('map').setView([-3.3869, 36.6830], 13);
+            
+            L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
+                attribution: '© OpenStreetMap contributors'
+            }).addTo(map);
+            
+            L.marker([-3.3869, 36.6830]).addTo(map)
+                .bindPopup('<b>Nova Trails</b><br>Arusha, Tanzania')
+                .openPopup();
+
+            // FAQ functionality
+            const faqItems = document.querySelectorAll('.faq-item');
+            faqItems.forEach(item => {
+                const question = item.querySelector('.faq-question');
+                question.addEventListener('click', () => {
+                    item.classList.toggle('active');
+                });
+            });
+
+            // Form submission
+            const contactForm = document.getElementById('contact-form');
+            contactForm.addEventListener('submit', function(e) {
+                e.preventDefault();
+                
+                // Get form data
+                const formData = new FormData(contactForm);
+                const data = Object.fromEntries(formData.entries());
+                
+                // Here you would typically send the data to your backend
+                console.log('Form submitted:', data);
+                
+                // Show success message
+                alert('Thank you for your message! We\'ll get back to you within 24 hours.');
+                contactForm.reset();
+            });
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,1135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Destinations - Nova Trails</title>
+    <meta name="description" content="Explore Tanzania's incredible destinations with Nova Trails - From Serengeti safaris to Kilimanjaro climbs and Zanzibar beaches">
+    <meta name="author" content="Nova Trails">
+    <link rel="icon" type="image/png" href="images/logo.jpg">
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Common Styles -->
+    <link rel="stylesheet" href="common.css">
+</head>
+<body>
+    <!-- Include Header -->
+    <div id="header-placeholder"></div>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <!-- Page Hero Section -->
+        <section class="page-hero" style="background-image: url('https://images.unsplash.com/photo-1516426122078-c23e76319801?w=1920&h=1080&fit=crop&crop=center&q=90');">
+            <div class="page-hero-overlay"></div>
+            <div class="page-hero-content">
+                <h1 class="page-hero-title">Explore Tanzania</h1>
+                <p class="page-hero-subtitle">Discover breathtaking landscapes, incredible wildlife, and rich cultures across East Africa</p>
+            </div>
+        </section>
+
+        <!-- Breadcrumb -->
+        <div class="breadcrumb">
+            <div class="breadcrumb-container">
+                <nav class="breadcrumb-nav">
+                    <a href="index.html" class="breadcrumb-link">Home</a>
+                    <span class="breadcrumb-separator">/</span>
+                    <span>Destinations</span>
+                </nav>
+            </div>
+        </div>
+
+        <!-- Destination Categories -->
+        <section class="section">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Choose Your Adventure</h2>
+                    <p class="section-subtitle">From wildlife safaris to mountain climbs and beach getaways</p>
+                </div>
+                
+                <div class="category-filters">
+                    <button class="category-btn active" data-category="all">All Destinations</button>
+                    <button class="category-btn" data-category="safari">Safari Parks</button>
+                    <button class="category-btn" data-category="mountain">Mountains</button>
+                    <button class="category-btn" data-category="beach">Beaches</button>
+                    <button class="category-btn" data-category="cultural">Cultural Sites</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Featured Destinations -->
+        <section class="section bg-light">
+            <div class="container">
+                <div class="destinations-container" id="destinations-grid">
+                    <!-- Northern Circuit Safari Parks -->
+                    <div class="destination-item large-destination" data-category="safari">
+                        <div class="destination-image">
+                            <img src="https://images.unsplash.com/photo-1549366021-9f761d040a94?w=800&h=600&fit=crop&crop=center&q=90" alt="Serengeti National Park" class="destination-img">
+                            <div class="destination-badge">Northern Circuit</div>
+                        </div>
+                        <div class="destination-content">
+                            <h3 class="destination-name">Serengeti National Park</h3>
+                            <p class="destination-location">Northern Tanzania</p>
+                            <p class="destination-description">Witness the Great Migration and explore endless plains teeming with wildlife. Home to over 2 million wildebeest, zebras, and gazelles.</p>
+                            <div class="destination-highlights">
+                                <span class="highlight-tag">Great Migration</span>
+                                <span class="highlight-tag">Big Five</span>
+                                <span class="highlight-tag">UNESCO Site</span>
+                            </div>
+                            <div class="destination-info">
+                                <div class="info-item">
+                                    <span class="info-label">Best Time:</span>
+                                    <span class="info-value">June - October</span>
+                                </div>
+                                <div class="info-item">
+                                    <span class="info-label">Duration:</span>
+                                    <span class="info-value">3-5 Days</span>
+                                </div>
+                            </div>
+                            <a href="arusha.html" class="btn btn-primary">Explore Serengeti</a>
+                        </div>
+                    </div>
+
+                    <!-- Ngorongoro Crater -->
+                    <div class="destination-item" data-category="safari">
+                        <div class="destination-image">
+                            <img src="https://images.unsplash.com/photo-1564760055775-d63b17a55c44?w=600&h=400&fit=crop&crop=center&q=90" alt="Ngorongoro Crater" class="destination-img">
+                            <div class="destination-badge">Crater Experience</div>
+                        </div>
+                        <div class="destination-content">
+                            <h3 class="destination-name">Ngorongoro Crater</h3>
+                            <p class="destination-location">Northern Tanzania</p>
+                            <p class="destination-description">Descend into Africa's Eden - the world's largest inactive volcanic caldera with incredible wildlife density.</p>
+                            <div class="destination-highlights">
+                                <span class="highlight-tag">Black Rhino</span>
+                                <span class="highlight-tag">Crater Floor</span>
+                            </div>
+                            <div class="destination-info">
+                                <div class="info-item">
+                                    <span class="info-label">Best Time:</span>
+                                    <span class="info-value">Year Round</span>
+                                </div>
+                                <div class="info-item">
+                                    <span class="info-label">Duration:</span>
+                                    <span class="info-value">1-2 Days</span>
+                                </div>
+                            </div>
+                            <a href="arusha.html" class="btn btn-primary">Visit Crater</a>
+                        </div>
+                    </div>
+
+                    <!-- Mount Kilimanjaro -->
+                    <div class="destination-item" data-category="mountain">
+                        <div class="destination-image">
+                            <img src="https://images.unsplash.com/photo-1577717903315-1691ae25ab3f?w=600&h=400&fit=crop&crop=center&q=90" alt="Mount Kilimanjaro" class="destination-img">
+                            <div class="destination-badge">Adventure</div>
+                        </div>
+                        <div class="destination-content">
+                            <h3 class="destination-name">Mount Kilimanjaro</h3>
+                            <p class="destination-location">Northern Tanzania</p>
+                            <p class="destination-description">Conquer Africa's highest peak at 5,895m. No technical climbing required - just determination and proper preparation.</p>
+                            <div class="destination-highlights">
+                                <span class="highlight-tag">5,895m Summit</span>
+                                <span class="highlight-tag">Multiple Routes</span>
+                            </div>
+                            <div class="destination-info">
+                                <div class="info-item">
+                                    <span class="info-label">Best Time:</span>
+                                    <span class="info-value">June - October</span>
+                                </div>
+                                <div class="info-item">
+                                    <span class="info-label">Duration:</span>
+                                    <span class="info-value">6-9 Days</span>
+                                </div>
+                            </div>
+                            <a href="contact.html" class="btn btn-primary">Plan Climb</a>
+                        </div>
+                    </div>
+
+                    <!-- Tarangire National Park -->
+                    <div class="destination-item" data-category="safari">
+                        <div class="destination-image">
+                            <img src="https://images.unsplash.com/photo-1551969014-7d2c4cddf0b6?w=600&h=400&fit=crop&crop=center&q=90" alt="Tarangire National Park" class="destination-img">
+                            <div class="destination-badge">Elephant Paradise</div>
+                        </div>
+                        <div class="destination-content">
+                            <h3 class="destination-name">Tarangire National Park</h3>
+                            <p class="destination-location">Northern Tanzania</p>
+                            <p class="destination-description">Famous for large elephant herds and iconic baobab trees. Less crowded with excellent wildlife viewing.</p>
+                            <div class="destination-highlights">
+                                <span class="highlight-tag">Elephants</span>
+                                <span class="highlight-tag">Baobab Trees</span>
+                            </div>
+                            <div class="destination-info">
+                                <div class="info-item">
+                                    <span class="info-label">Best Time:</span>
+                                    <span class="info-value">June - October</span>
+                                </div>
+                                <div class="info-item">
+                                    <span class="info-label">Duration:</span>
+                                    <span class="info-value">1-2 Days</span>
+                                </div>
+                            </div>
+                            <a href="arusha.html" class="btn btn-primary">Discover Tarangire</a>
+                        </div>
+                    </div>
+
+                    <!-- Lake Manyara -->
+                    <div class="destination-item" data-category="safari">
+                        <div class="destination-image">
+                            <img src="https://images.unsplash.com/photo-1582719201952-a53cf7d1e72c?w=600&h=400&fit=crop&crop=center&q=90" alt="Lake Manyara" class="destination-img">
+                            <div class="destination-badge">Unique Wildlife</div>
+                        </div>
+                        <div class="destination-content">
+                            <h3 class="destination-name">Lake Manyara National Park</h3>
+                            <p class="destination-location">Northern Tanzania</p>
+                            <p class="destination-description">Famous for tree-climbing lions and vast flocks of flamingos. Diverse ecosystems in a compact area.</p>
+                            <div class="destination-highlights">
+                                <span class="highlight-tag">Tree Lions</span>
+                                <span class="highlight-tag">Flamingos</span>
+                            </div>
+                            <div class="destination-info">
+                                <div class="info-item">
+                                    <span class="info-label">Best Time:</span>
+                                    <span class="info-value">Year Round</span>
+                                </div>
+                                <div class="info-item">
+                                    <span class="info-label">Duration:</span>
+                                    <span class="info-value">1 Day</span>
+                                </div>
+                            </div>
+                            <a href="arusha.html" class="btn btn-primary">Visit Manyara</a>
+                        </div>
+                    </div>
+
+                    <!-- Zanzibar -->
+                    <div class="destination-item" data-category="beach">
+                        <div class="destination-image">
+                            <img src="https://images.unsplash.com/photo-1544551763-46a013bb70d5?w=600&h=400&fit=crop&crop=center&q=90" alt="Zanzibar Beach" class="destination-img">
+                            <div class="destination-badge">Island Paradise</div>
+                        </div>
+                        <div class="destination-content">
+                            <h3 class="destination-name">Zanzibar Archipelago</h3>
+                            <p class="destination-location">Indian Ocean</p>
+                            <p class="destination-description">Pristine white sand beaches, crystal clear waters, and rich Swahili culture. Perfect safari extension.</p>
+                            <div class="destination-highlights">
+                                <span class="highlight-tag">White Beaches</span>
+                                <span class="highlight-tag">Spice Tours</span>
+                            </div>
+                            <div class="destination-info">
+                                <div class="info-item">
+                                    <span class="info-label">Best Time:</span>
+                                    <span class="info-value">June - October</span>
+                                </div>
+                                <div class="info-item">
+                                    <span class="info-label">Duration:</span>
+                                    <span class="info-value">3-7 Days</span>
+                                </div>
+                            </div>
+                            <a href="contact.html" class="btn btn-primary">Explore Zanzibar</a>
+                        </div>
+                    </div>
+
+                    <!-- Ruaha National Park -->
+                    <div class="destination-item" data-category="safari">
+                        <div class="destination-image">
+                            <img src="https://images.unsplash.com/photo-1571833090015-4c28d7e30942?w=600&h=400&fit=crop&crop=center&q=90" alt="Ruaha National Park" class="destination-img">
+                            <div class="destination-badge">Southern Circuit</div>
+                        </div>
+                        <div class="destination-content">
+                            <h3 class="destination-name">Ruaha National Park</h3>
+                            <p class="destination-location">Southern Tanzania</p>
+                            <p class="destination-description">Tanzania's largest park with rugged landscapes and excellent predator viewing. Less crowded wilderness experience.</p>
+                            <div class="destination-highlights">
+                                <span class="highlight-tag">Large Cats</span>
+                                <span class="highlight-tag">Remote</span>
+                            </div>
+                            <div class="destination-info">
+                                <div class="info-item">
+                                    <span class="info-label">Best Time:</span>
+                                    <span class="info-value">May - December</span>
+                                </div>
+                                <div class="info-item">
+                                    <span class="info-label">Duration:</span>
+                                    <span class="info-value">3-4 Days</span>
+                                </div>
+                            </div>
+                            <a href="contact.html" class="btn btn-primary">Visit Ruaha</a>
+                        </div>
+                    </div>
+
+                    <!-- Selous Game Reserve -->
+                    <div class="destination-item" data-category="safari">
+                        <div class="destination-image">
+                            <img src="https://images.unsplash.com/photo-1578662996442-48f60103fc96?w=600&h=400&fit=crop&crop=center&q=90" alt="Selous Game Reserve" class="destination-img">
+                            <div class="destination-badge">River Safari</div>
+                        </div>
+                        <div class="destination-content">
+                            <h3 class="destination-name">Selous Game Reserve</h3>
+                            <p class="destination-location">Southern Tanzania</p>
+                            <p class="destination-description">Vast wilderness with boat safaris along the Rufiji River. Unique perspective on African wildlife.</p>
+                            <div class="destination-highlights">
+                                <span class="highlight-tag">Boat Safari</span>
+                                <span class="highlight-tag">Walking Safari</span>
+                            </div>
+                            <div class="destination-info">
+                                <div class="info-item">
+                                    <span class="info-label">Best Time:</span>
+                                    <span class="info-value">June - October</span>
+                                </div>
+                                <div class="info-item">
+                                    <span class="info-label">Duration:</span>
+                                    <span class="info-value">3-4 Days</span>
+                                </div>
+                            </div>
+                            <a href="contact.html" class="btn btn-primary">Explore Selous</a>
+                        </div>
+                    </div>
+
+                    <!-- Stone Town -->
+                    <div class="destination-item" data-category="cultural">
+                        <div class="destination-image">
+                            <img src="https://images.unsplash.com/photo-1571897149738-2daa3bfe2c83?w=600&h=400&fit=crop&crop=center&q=90" alt="Stone Town Zanzibar" class="destination-img">
+                            <div class="destination-badge">UNESCO Site</div>
+                        </div>
+                        <div class="destination-content">
+                            <h3 class="destination-name">Stone Town</h3>
+                            <p class="destination-location">Zanzibar</p>
+                            <p class="destination-description">Historic heart of Zanzibar with narrow streets, markets, and Swahili architecture. UNESCO World Heritage site.</p>
+                            <div class="destination-highlights">
+                                <span class="highlight-tag">Historic Sites</span>
+                                <span class="highlight-tag">Local Markets</span>
+                            </div>
+                            <div class="destination-info">
+                                <div class="info-item">
+                                    <span class="info-label">Best Time:</span>
+                                    <span class="info-value">Year Round</span>
+                                </div>
+                                <div class="info-item">
+                                    <span class="info-label">Duration:</span>
+                                    <span class="info-value">1-2 Days</span>
+                                </div>
+                            </div>
+                            <a href="contact.html" class="btn btn-primary">Discover Stone Town</a>
+                        </div>
+                    </div>
+
+                    <!-- Maasai Cultural Experience -->
+                    <div class="destination-item" data-category="cultural">
+                        <div class="destination-image">
+                            <img src="https://images.unsplash.com/photo-1578313247791-4ba24c2d6d39?w=600&h=400&fit=crop&crop=center&q=90" alt="Maasai Culture" class="destination-img">
+                            <div class="destination-badge">Cultural</div>
+                        </div>
+                        <div class="destination-content">
+                            <h3 class="destination-name">Maasai Villages</h3>
+                            <p class="destination-location">Northern Tanzania</p>
+                            <p class="destination-description">Authentic cultural experiences with traditional Maasai communities. Learn about customs, traditions, and daily life.</p>
+                            <div class="destination-highlights">
+                                <span class="highlight-tag">Traditional Culture</span>
+                                <span class="highlight-tag">Community Visit</span>
+                            </div>
+                            <div class="destination-info">
+                                <div class="info-item">
+                                    <span class="info-label">Best Time:</span>
+                                    <span class="info-value">Year Round</span>
+                                </div>
+                                <div class="info-item">
+                                    <span class="info-label">Duration:</span>
+                                    <span class="info-value">Half Day</span>
+                                </div>
+                            </div>
+                            <a href="contact.html" class="btn btn-primary">Cultural Tour</a>
+                        </div>
+                    </div>
+
+                    <!-- Mount Meru -->
+                    <div class="destination-item" data-category="mountain">
+                        <div class="destination-image">
+                            <img src="https://images.unsplash.com/photo-1544198365-f5d60b6d8190?w=600&h=400&fit=crop&crop=center&q=90" alt="Mount Meru" class="destination-img">
+                            <div class="destination-badge">Hidden Gem</div>
+                        </div>
+                        <div class="destination-content">
+                            <h3 class="destination-name">Mount Meru</h3>
+                            <p class="destination-location">Arusha National Park</p>
+                            <p class="destination-description">Tanzania's second highest peak at 4,566m. Excellent Kilimanjaro preparation climb with stunning views.</p>
+                            <div class="destination-highlights">
+                                <span class="highlight-tag">4,566m Summit</span>
+                                <span class="highlight-tag">Kilimanjaro Training</span>
+                            </div>
+                            <div class="destination-info">
+                                <div class="info-item">
+                                    <span class="info-label">Best Time:</span>
+                                    <span class="info-value">June - February</span>
+                                </div>
+                                <div class="info-item">
+                                    <span class="info-label">Duration:</span>
+                                    <span class="info-value">3-4 Days</span>
+                                </div>
+                            </div>
+                            <a href="contact.html" class="btn btn-primary">Climb Meru</a>
+                        </div>
+                    </div>
+
+                    <!-- Pemba Island -->
+                    <div class="destination-item" data-category="beach">
+                        <div class="destination-image">
+                            <img src="https://images.unsplash.com/photo-1540979388789-6cee28a1cdc9?w=600&h=400&fit=crop&crop=center&q=90" alt="Pemba Island" class="destination-img">
+                            <div class="destination-badge">Untouched</div>
+                        </div>
+                        <div class="destination-content">
+                            <h3 class="destination-name">Pemba Island</h3>
+                            <p class="destination-location">Zanzibar Archipelago</p>
+                            <p class="destination-description">The "Green Island" offers pristine reefs, excellent diving, and traditional dhow sailing experiences.</p>
+                            <div class="destination-highlights">
+                                <span class="highlight-tag">World-class Diving</span>
+                                <span class="highlight-tag">Untouched Nature</span>
+                            </div>
+                            <div class="destination-info">
+                                <div class="info-item">
+                                    <span class="info-label">Best Time:</span>
+                                    <span class="info-value">October - March</span>
+                                </div>
+                                <div class="info-item">
+                                    <span class="info-label">Duration:</span>
+                                    <span class="info-value">3-5 Days</span>
+                                </div>
+                            </div>
+                            <a href="contact.html" class="btn btn-primary">Visit Pemba</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Safari Circuits -->
+        <section class="section">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Popular Safari Circuits</h2>
+                    <p class="section-subtitle">Curated routes combining multiple destinations for the ultimate Tanzania experience</p>
+                </div>
+                
+                <div class="circuits-grid">
+                    <div class="circuit-card">
+                        <div class="circuit-header">
+                            <h3 class="circuit-title">Classic Northern Circuit</h3>
+                            <div class="circuit-duration">7-10 Days</div>
+                        </div>
+                        <div class="circuit-content">
+                            <div class="circuit-route">
+                                <div class="route-item">Arusha</div>
+                                <div class="route-arrow">→</div>
+                                <div class="route-item">Tarangire</div>
+                                <div class="route-arrow">→</div>
+                                <div class="route-item">Serengeti</div>
+                                <div class="route-arrow">→</div>
+                                <div class="route-item">Ngorongoro</div>
+                            </div>
+                            <p class="circuit-description">The most popular safari route covering Tanzania's most famous parks and the Great Migration.</p>
+                            <ul class="circuit-highlights">
+                                <li>Great Migration viewing</li>
+                                <li>Big Five encounters</li>
+                                <li>Ngorongoro Crater descent</li>
+                                <li>Cultural village visits</li>
+                            </ul>
+                            <a href="contact.html" class="btn btn-primary">Plan This Circuit</a>
+                        </div>
+                    </div>
+                    
+                    <div class="circuit-card">
+                        <div class="circuit-header">
+                            <h3 class="circuit-title">Southern Wilderness Circuit</h3>
+                            <div class="circuit-duration">8-12 Days</div>
+                        </div>
+                        <div class="circuit-content">
+                            <div class="circuit-route">
+                                <div class="route-item">Dar es Salaam</div>
+                                <div class="route-arrow">→</div>
+                                <div class="route-item">Selous</div>
+                                <div class="route-arrow">→</div>
+                                <div class="route-item">Ruaha</div>
+                                <div class="route-arrow">→</div>
+                                <div class="route-item">Zanzibar</div>
+                            </div>
+                            <p class="circuit-description">Remote parks with fewer crowds, excellent predator viewing, and unique boat safaris.</p>
+                            <ul class="circuit-highlights">
+                                <li>Boat safaris on Rufiji River</li>
+                                <li>Walking safaris allowed</li>
+                                <li>Large predator populations</li>
+                                <li>Beach extension in Zanzibar</li>
+                            </ul>
+                            <a href="contact.html" class="btn btn-primary">Plan This Circuit</a>
+                        </div>
+                    </div>
+                    
+                    <div class="circuit-card">
+                        <div class="circuit-header">
+                            <h3 class="circuit-title">Kilimanjaro & Safari Combo</h3>
+                            <div class="circuit-duration">12-16 Days</div>
+                        </div>
+                        <div class="circuit-content">
+                            <div class="circuit-route">
+                                <div class="route-item">Kilimanjaro</div>
+                                <div class="route-arrow">→</div>
+                                <div class="route-item">Recovery</div>
+                                <div class="route-arrow">→</div>
+                                <div class="route-item">Safari</div>
+                                <div class="route-arrow">→</div>
+                                <div class="route-item">Zanzibar</div>
+                            </div>
+                            <p class="circuit-description">Ultimate Tanzania adventure combining mountain climbing, wildlife safari, and beach relaxation.</p>
+                            <ul class="circuit-highlights">
+                                <li>Kilimanjaro summit attempt</li>
+                                <li>Northern circuit safari</li>
+                                <li>Beach recovery time</li>
+                                <li>Complete Tanzania experience</li>
+                            </ul>
+                            <a href="contact.html" class="btn btn-primary">Plan This Circuit</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Planning Tools -->
+        <section class="section planning-tools bg-light">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Plan Your Perfect Trip</h2>
+                    <p class="section-subtitle">Tools and resources to help you choose the right destinations</p>
+                </div>
+                
+                <div class="tools-grid">
+                    <div class="tool-card">
+                        <div class="tool-icon">🗓️</div>
+                        <h3 class="tool-title">When to Visit</h3>
+                        <p class="tool-description">Find the best time to visit each destination based on weather, wildlife movements, and crowds.</p>
+                        <a href="traveltips.html" class="btn btn-secondary">View Calendar</a>
+                    </div>
+                    
+                    <div class="tool-card">
+                        <div class="tool-icon">📋</div>
+                        <h3 class="tool-title">Trip Planner</h3>
+                        <p class="tool-description">Use our interactive tool to build a custom itinerary based on your interests and time available.</p>
+                        <a href="contact.html" class="btn btn-secondary">Start Planning</a>
+                    </div>
+                    
+                    <div class="tool-card">
+                        <div class="tool-icon">💰</div>
+                        <h3 class="tool-title">Budget Calculator</h3>
+                        <p class="tool-description">Estimate costs for different types of safaris and accommodations to fit your budget.</p>
+                        <a href="contact.html" class="btn btn-secondary">Calculate Costs</a>
+                    </div>
+                    
+                    <div class="tool-card">
+                        <div class="tool-icon">📚</div>
+                        <h3 class="tool-title">Travel Guide</h3>
+                        <p class="tool-description">Download our comprehensive Tanzania travel guide with detailed destination information.</p>
+                        <a href="traveltips.html" class="btn btn-secondary">Get Guide</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA Section -->
+        <section class="section cta-section bg-primary">
+            <div class="container text-center">
+                <h2 class="cta-title">Ready to Explore Tanzania?</h2>
+                <p class="cta-subtitle">Let our destination experts help you choose the perfect combination of experiences for your adventure</p>
+                <div class="cta-buttons">
+                    <a href="contact.html" class="btn btn-white">Get Custom Itinerary</a>
+                    <a href="blog.html" class="btn btn-secondary">Read Travel Stories</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Include Footer -->
+    <div id="footer-placeholder"></div>
+
+    <style>
+        /* Category Filters */
+        .category-filters {
+            display: flex;
+            justify-content: center;
+            gap: 16px;
+            flex-wrap: wrap;
+            margin-bottom: 40px;
+        }
+
+        .category-btn {
+            padding: 12px 24px;
+            border: 2px solid #e2e8f0;
+            background: white;
+            color: #64748b;
+            border-radius: 50px;
+            font-weight: 500;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            font-size: 14px;
+        }
+
+        .category-btn:hover,
+        .category-btn.active {
+            background: #8bc34a;
+            border-color: #8bc34a;
+            color: white;
+        }
+
+        /* Destinations Container */
+        .destinations-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 32px;
+        }
+
+        .destination-item {
+            background: white;
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+            transition: all 0.3s ease;
+        }
+
+        .destination-item:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+        }
+
+        .large-destination {
+            grid-column: span 2;
+        }
+
+        .destination-image {
+            position: relative;
+            height: 250px;
+            overflow: hidden;
+        }
+
+        .large-destination .destination-image {
+            height: 300px;
+        }
+
+        .destination-img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.3s ease;
+        }
+
+        .destination-item:hover .destination-img {
+            transform: scale(1.05);
+        }
+
+        .destination-badge {
+            position: absolute;
+            top: 16px;
+            left: 16px;
+            background: rgba(139, 195, 74, 0.9);
+            color: white;
+            padding: 6px 16px;
+            border-radius: 20px;
+            font-size: 12px;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        .destination-content {
+            padding: 24px;
+        }
+
+        .destination-name {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.5rem;
+            font-weight: 600;
+            color: #1e293b;
+            margin-bottom: 8px;
+        }
+
+        .large-destination .destination-name {
+            font-size: 2rem;
+        }
+
+        .destination-location {
+            color: #8bc34a;
+            font-weight: 500;
+            margin-bottom: 12px;
+            font-size: 14px;
+        }
+
+        .destination-description {
+            color: #64748b;
+            line-height: 1.6;
+            margin-bottom: 16px;
+            font-size: 14px;
+        }
+
+        .large-destination .destination-description {
+            font-size: 16px;
+        }
+
+        .destination-highlights {
+            display: flex;
+            gap: 8px;
+            margin-bottom: 20px;
+            flex-wrap: wrap;
+        }
+
+        .highlight-tag {
+            background: rgba(139, 195, 74, 0.1);
+            color: #5a8f3d;
+            padding: 4px 12px;
+            border-radius: 20px;
+            font-size: 11px;
+            font-weight: 500;
+            border: 1px solid rgba(139, 195, 74, 0.3);
+        }
+
+        .destination-info {
+            display: flex;
+            gap: 24px;
+            margin-bottom: 20px;
+            flex-wrap: wrap;
+        }
+
+        .info-item {
+            display: flex;
+            flex-direction: column;
+            gap: 4px;
+        }
+
+        .info-label {
+            font-size: 12px;
+            color: #94a3b8;
+            font-weight: 500;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        .info-value {
+            font-size: 14px;
+            color: #1e293b;
+            font-weight: 600;
+        }
+
+        /* Circuits Grid */
+        .circuits-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 32px;
+        }
+
+        .circuit-card {
+            background: white;
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+            transition: all 0.3s ease;
+        }
+
+        .circuit-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+        }
+
+        .circuit-header {
+            background: linear-gradient(135deg, #1e293b 0%, #334155 100%);
+            color: white;
+            padding: 24px;
+            text-align: center;
+        }
+
+        .circuit-title {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.5rem;
+            font-weight: 600;
+            margin-bottom: 8px;
+        }
+
+        .circuit-duration {
+            opacity: 0.9;
+            font-size: 14px;
+        }
+
+        .circuit-content {
+            padding: 24px;
+        }
+
+        .circuit-route {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 20px;
+            flex-wrap: wrap;
+            gap: 8px;
+        }
+
+        .route-item {
+            background: #f1f5f9;
+            color: #1e293b;
+            padding: 8px 16px;
+            border-radius: 20px;
+            font-size: 12px;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        .route-arrow {
+            color: #8bc34a;
+            font-weight: bold;
+            font-size: 18px;
+        }
+
+        .circuit-description {
+            color: #64748b;
+            line-height: 1.6;
+            margin-bottom: 20px;
+        }
+
+        .circuit-highlights {
+            list-style: none;
+            margin-bottom: 24px;
+        }
+
+        .circuit-highlights li {
+            position: relative;
+            padding-left: 20px;
+            margin-bottom: 8px;
+            color: #475569;
+            font-size: 14px;
+        }
+
+        .circuit-highlights li::before {
+            content: '✓';
+            position: absolute;
+            left: 0;
+            color: #8bc34a;
+            font-weight: bold;
+        }
+
+        /* Planning Tools */
+        .tools-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 24px;
+        }
+
+        .tool-card {
+            background: white;
+            border-radius: 16px;
+            padding: 24px;
+            text-align: center;
+            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+            transition: all 0.3s ease;
+        }
+
+        .tool-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.12);
+        }
+
+        .tool-icon {
+            font-size: 2.5rem;
+            margin-bottom: 16px;
+        }
+
+        .tool-title {
+            font-size: 1.25rem;
+            font-weight: 600;
+            color: #1e293b;
+            margin-bottom: 12px;
+        }
+
+        .tool-description {
+            color: #64748b;
+            line-height: 1.6;
+            margin-bottom: 20px;
+            font-size: 14px;
+        }
+
+        /* CTA Section */
+        .cta-section {
+            color: white;
+        }
+
+        .cta-title {
+            font-family: 'Playfair Display', serif;
+            font-size: 2.5rem;
+            font-weight: 600;
+            margin-bottom: 16px;
+        }
+
+        .cta-subtitle {
+            font-size: 18px;
+            margin-bottom: 32px;
+            opacity: 0.9;
+            max-width: 600px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .cta-buttons {
+            display: flex;
+            gap: 20px;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 1024px) {
+            .large-destination {
+                grid-column: span 1;
+            }
+
+            .destinations-container {
+                grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+                gap: 24px;
+            }
+
+            .circuits-grid {
+                grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+                gap: 24px;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .destinations-container {
+                grid-template-columns: 1fr;
+                gap: 20px;
+            }
+
+            .destination-image,
+            .large-destination .destination-image {
+                height: 200px;
+            }
+
+            .destination-content {
+                padding: 20px;
+            }
+
+            .destination-name {
+                font-size: 1.25rem;
+            }
+
+            .large-destination .destination-name {
+                font-size: 1.5rem;
+            }
+
+            .category-filters {
+                gap: 8px;
+            }
+
+            .category-btn {
+                padding: 8px 16px;
+                font-size: 13px;
+            }
+
+            .circuit-route {
+                flex-direction: column;
+                gap: 12px;
+            }
+
+            .route-arrow {
+                transform: rotate(90deg);
+            }
+
+            .tools-grid {
+                grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+                gap: 16px;
+            }
+
+            .tool-card {
+                padding: 20px 16px;
+            }
+
+            .cta-title {
+                font-size: 2rem;
+            }
+
+            .cta-buttons {
+                flex-direction: column;
+                align-items: center;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .destination-content {
+                padding: 16px;
+            }
+
+            .destination-highlights {
+                gap: 4px;
+            }
+
+            .highlight-tag {
+                font-size: 10px;
+                padding: 3px 8px;
+            }
+
+            .destination-info {
+                gap: 16px;
+            }
+
+            .circuit-header {
+                padding: 20px 16px;
+            }
+
+            .circuit-content {
+                padding: 20px 16px;
+            }
+
+            .tool-icon {
+                font-size: 2rem;
+            }
+
+            .tool-title {
+                font-size: 1.1rem;
+            }
+        }
+
+        /* Filter animations */
+        .destination-item.hidden {
+            display: none;
+        }
+
+        .destination-item.show {
+            display: block;
+            animation: fadeInUp 0.5s ease-out;
+        }
+
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+    </style>
+
+    <script>
+        // Load header and footer
+        document.addEventListener('DOMContentLoaded', function() {
+            // Load header
+            fetch('header.html')
+                .then(response => response.text())
+                .then(data => {
+                    document.getElementById('header-placeholder').innerHTML = data;
+                    const headerScript = document.querySelector('#header-placeholder script');
+                    if (headerScript) {
+                        eval(headerScript.innerHTML);
+                    }
+                })
+                .catch(error => console.error('Error loading header:', error));
+
+            // Load footer
+            fetch('footer.html')
+                .then(response => response.text())
+                .then(data => {
+                    document.getElementById('footer-placeholder').innerHTML = data;
+                    const footerScript = document.querySelector('#footer-placeholder script');
+                    if (footerScript) {
+                        eval(footerScript.innerHTML);
+                    }
+                })
+                .catch(error => console.error('Error loading footer:', error));
+
+            // Category filtering
+            const categoryBtns = document.querySelectorAll('.category-btn');
+            const destinationItems = document.querySelectorAll('.destination-item');
+
+            categoryBtns.forEach(btn => {
+                btn.addEventListener('click', () => {
+                    // Remove active class from all buttons
+                    categoryBtns.forEach(b => b.classList.remove('active'));
+                    // Add active class to clicked button
+                    btn.classList.add('active');
+
+                    const category = btn.getAttribute('data-category');
+
+                    // Filter destination items
+                    destinationItems.forEach(item => {
+                        if (category === 'all' || item.getAttribute('data-category') === category) {
+                            item.style.display = 'block';
+                            item.classList.add('show');
+                        } else {
+                            item.style.display = 'none';
+                            item.classList.remove('show');
+                        }
+                    });
+
+                    // Update grid layout after filtering
+                    setTimeout(() => {
+                        const grid = document.getElementById('destinations-grid');
+                        grid.style.display = 'grid';
+                    }, 100);
+                });
+            });
+
+            // Scroll animations
+            const observerOptions = {
+                threshold: 0.1,
+                rootMargin: '0px 0px -50px 0px'
+            };
+
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.style.opacity = '1';
+                        entry.target.style.transform = 'translateY(0)';
+                    }
+                });
+            }, observerOptions);
+
+            // Observe elements for scroll animations
+            document.querySelectorAll('.destination-item, .circuit-card, .tool-card').forEach((el, index) => {
+                el.style.opacity = '0';
+                el.style.transform = 'translateY(20px)';
+                el.style.transition = `opacity 0.6s ease ${index * 0.1}s, transform 0.6s ease ${index * 0.1}s`;
+                observer.observe(el);
+            });
+
+            // Destination card click handling
+            destinationItems.forEach(item => {
+                item.addEventListener('click', function(e) {
+                    // Don't trigger if clicking on the button
+                    if (e.target.classList.contains('btn')) return;
+                    
+                    const button = this.querySelector('.btn');
+                    if (button) {
+                        button.click();
+                    }
+                });
+            });
+
+            // Add interactive effects for destination cards
+            destinationItems.forEach(item => {
+                item.style.cursor = 'pointer';
+            });
+
+            // Circuit planning interactions
+            const circuitCards = document.querySelectorAll('.circuit-card');
+            circuitCards.forEach(card => {
+                card.addEventListener('click', function(e) {
+                    if (e.target.classList.contains('btn')) return;
+                    
+                    const circuitName = this.querySelector('.circuit-title').textContent;
+                    const duration = this.querySelector('.circuit-duration').textContent;
+                    
+                    console.log(`Selected circuit: ${circuitName} (${duration})`);
+                    
+                    // In a real application, this would open a detailed itinerary
+                    alert(`You've selected: ${circuitName}\nDuration: ${duration}\n\nClick "Plan This Circuit" to get a custom quote!`);
+                });
+                
+                card.style.cursor = 'pointer';
+            });
+        });
+    </script>
+</body>
+</html>
